@@ -1,5 +1,21 @@
 # ZoneLevelUp
 
+## 2.0.0-beta29-r104 · 2026-11-30 multiplayer build
+
+### English
+
+Multiplayer build dated November 30. Guild members can share completion of daily quests. The Atlas shows additional classes and professions. Four event types and the werewolf lunar cycle are included, plus a fix for joining with long race descriptions. Install the dated client and server files together. Back up existing worlds and keep the PERSONAJES CREADOS folder present before starting the dedicated server. If it is missing, saved personal ZoneLevelUp progression is reset with a backup.
+
+### Español
+
+Compilación multijugador del 30 de noviembre. Los miembros de un gremio pueden compartir la finalización de las misiones diarias. El Atlas muestra clases y oficios adicionales. Incluye cuatro tipos de evento, el ciclo lunar del licántropo y una corrección de la conexión con descripciones de raza largas. Instala juntos cliente y servidor de esa fecha. Antes de arrancar el servidor dedicado, respalda los mundos existentes y conserva la carpeta PERSONAJES CREADOS. Si falta, se crea un respaldo y se reinicia la progresión personal guardada de ZoneLevelUp.
+
+[Official singleplayer Release from November 28 / Release oficial para un jugador del 28 de noviembre](https://www.curseforge.com/minecraft/mc-mods/zonelevelup/files/9874492). This multiplayer update is a separate build. / Esta actualización multijugador es una compilación separada.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/minecraft/mc-mods/zonelevelup/files)
+
+## Previous documentation / Documentación anterior
+
 ## 2.0.0-beta29-r104
 
 ### English
