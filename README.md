@@ -1,5 +1,33 @@
 # ZoneLevelUp
 
+## Current version / Versión actual: 2.0.0
+
+### English
+
+One JAR for client, server and singleplayer. Update both sides together. ZoneCore 2.1.4+ is required only on dedicated servers. Back up your world and `config/ZONEMODS/zonelevelup` first, and update the add-ons to their ZoneLevelUp 2.0 files.
+
+- Professions grant bonuses instead of blocking modded content. Enchanting (Arcanist) and forging modded gear (Blacksmith) remain exclusive.
+- Second profession, unlocked through missions.
+- New classes: Monk and Tamer. New races: Phoenix and Kitsune.
+- Atlas reorganised into seven chapters and new 3D characters (the full set needs ZoneArsenal).
+- Weekly 1v1 league, weekend guild war and profession mastery.
+
+### Español
+
+Un solo JAR para cliente, servidor y un jugador. Actualiza ambos lados a la vez. ZoneCore 2.1.4 o posterior solo es obligatorio en servidor dedicado. Respalda antes el mundo y `config/ZONEMODS/zonelevelup`, y actualiza los complementos a sus archivos para ZoneLevelUp 2.0.
+
+- Las profesiones dan ventajas en lugar de bloquear contenido de otros mods. Encantar (Arcanista) y forjar equipo de mods (Herrero) siguen siendo exclusivos.
+- Segunda profesión, que se desbloquea con misiones.
+- Clases nuevas: Monje y Domador. Razas nuevas: Fénix y Kitsune.
+- Atlas reorganizado en siete capítulos y personajes 3D nuevos (el conjunto completo necesita ZoneArsenal).
+- Liga 1v1 semanal, guerra de gremios de fin de semana y maestría de profesión.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/projects/1738050/files)
+
+## Previous documentation / Documentación anterior
+
+The versions named below are historical. / Las versiones citadas abajo son históricas.
+
 ## 2.0.0-beta29-r104 · 2026-11-30 multiplayer build
 
 ### English
